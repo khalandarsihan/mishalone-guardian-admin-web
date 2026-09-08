@@ -4,6 +4,11 @@ import Login from "./routes/Login";
 import AdminLayout from "./routes/admin/AdminLayout";
 import Overview from "./routes/admin/Overview";
 import Students from "./routes/admin/Students";
+import Devices from "./routes/admin/Devices";
+import StudyModes from "./routes/admin/StudyModes";
+import AppsWeb from "./routes/admin/AppsWeb";
+import Reports from "./routes/admin/Reports";
+import Settings from "./routes/admin/Settings";
 import StubPage from "./routes/admin/StubPage";
 
 function RequireAuth({ children }) {
@@ -29,13 +34,13 @@ export default function App() {
 			>
 				<Route index element={<Overview />} />
 				<Route path="students" element={<Students />} />
-				<Route path="devices" element={<StubPage title="Devices" />} />
-				<Route path="study-modes" element={<StubPage title="Study Modes" />} />
-				<Route path="apps-web" element={<StubPage title="Apps & Web" />} />
+				<Route path="devices" element={<Devices />} />
+				<Route path="study-modes" element={<StudyModes />} />
+				<Route path="apps-web" element={<AppsWeb />} />
 				<Route path="activity" element={<StubPage title="Activity" />} />
 				<Route path="alerts" element={<StubPage title="Alerts" />} />
-				<Route path="reports" element={<StubPage title="Reports" />} />
-				<Route path="settings" element={<StubPage title="Settings" />} />
+				<Route path="reports" element={<Reports />} />
+				<Route path="settings" element={<Settings />} />
 				<Route path="*" element={<Navigate to="/" replace />} />
 			</Route>
 		</Routes>
